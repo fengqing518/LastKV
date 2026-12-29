@@ -1,0 +1,1 @@
+# YAL Memory Integration Notes\n\nThis file is reserved for documenting the boundary between persistent YAL Memory Engine state and transient model KV state.\n\nInitial rule: do not merge or copy persistent memory records into KV cache blindly. Define explicit retrieval, serialization, invalidation, provenance, and evaluation contracts first.\n
