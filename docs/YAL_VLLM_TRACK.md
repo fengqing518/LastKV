@@ -1,0 +1,1 @@
+# YAL vLLM Track\n\nThis branch is reserved for vLLM serving experiments, multi-GPU behavior, memory profiling, and compatibility work.\n\nKeep upstream LastKV behavior reproducible before making YAL-specific changes.\n
